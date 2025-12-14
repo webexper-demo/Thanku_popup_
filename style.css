@@ -1,0 +1,72 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+.open-btn {
+padding: 15px 30px;
+font-size: 18px;
+border: none;
+border-radius: 30px;
+cursor: pointer;
+background: #fff;
+color: #333;
+transition: 0.3s;
+}
+
+
+.open-btn:hover {
+transform: scale(1.05);
+}
+
+
+.popup {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.6);
+display: none;
+align-items: center;
+justify-content: center;
+}
+
+
+.popup-content {
+background: #fff;
+padding: 30px;
+width: 300px;
+text-align: center;
+border-radius: 15px;
+animation: popupAnim 0.4s ease;
+}
+
+
+.popup-content h2 {
+margin-bottom: 10px;
+}
+
+
+.popup-content p {
+margin-bottom: 20px;
+}
+
+
+.close-btn {
+padding: 10px 20px;
+border: none;
+border-radius: 20px;
+}
